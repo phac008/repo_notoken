@@ -1,0 +1,8 @@
+site_name: "rnt"
+site_description: "rnt"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
